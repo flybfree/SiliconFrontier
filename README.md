@@ -2,7 +2,7 @@
 
 A local multi-agent LLM simulation. Agents sense their environment, reason internally, take one action per turn, and reflect on outcomes. The simulation runs against any OpenAI-compatible inference server.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ---
 
@@ -415,3 +415,9 @@ See [USER_MANUAL.md](USER_MANUAL.md) for full configuration reference, item flag
 - Item editor — inline items and library placements, with conditional fields for hidden knowledge, return obligations, durable use effects, and consumable effects
 - Location editor — connections multiselect, status effects, inline system add/remove
 - Relationship editor — preset dropdowns for each directed agent pair with descriptions inline
+
+## License
+
+The [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) license (`LicenseRef-MITNC-1.0`) applies only to original copyrightable material that flybfree owns or has authority to license. Third-party material, public-domain material, existing third-party license terms, attribution notices, and previously granted rights remain unaffected.
+
+Bundled third-party packages and their licenses, including those in `dist/`, remain subject to their original terms.
